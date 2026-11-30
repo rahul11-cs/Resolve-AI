@@ -176,7 +176,7 @@ DB2_PORT=50001
 DB2_DATABASE=BLUDB
 DB2_USER=resolve_app
 DB2_PASSWORD=your_secure_db2_password
-FRONTEND_URL=https://resolve-ai.vercel.app
+FRONTEND_URL=https://resolvex-ai.vercel.app
 PORT=8000
 ```
 
