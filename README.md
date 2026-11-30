@@ -8,7 +8,7 @@
 
 > **IBM Db2 TechX Workshop Hackathon Submission**  
 > **Track:** Developer Tools & AI Infrastructure  
-> **Live App URL:** [https://resolvex-ai.vercel.app/]   
+> **Live App URL:** https://resolvex-ai.vercel.app/   
 > **GitHub Repository:** [https://github.com/rahul11-cs/Resolve-AI-](https://github.com/rahul11-cs/Resolve-AI-)  
 > **Mandatory Pull Request:** [https://github.com/rahul11-cs/Resolve-AI-/pull/1](https://github.com/rahul11-cs/Resolve-AI-/pull/1)
 
