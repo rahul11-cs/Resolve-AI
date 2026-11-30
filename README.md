@@ -94,7 +94,7 @@ IBM Db2 serves as the unified relational and vector database for the platform:
 
 Troubleshooting fixes ranked by what actually worked for other engineers. Paste an error message, get matching fixes, see why each one matched, and vote on whether it worked. Rankings use the Wilson 95% lower bound so one lucky vote cannot outrank a fix with a long track record.
 
-**Live app:** [https://ais-pre-kld3r2fel6vjldoq4ftwqd-958570842900.asia-southeast1.run.app](https://ais-pre-kld3r2fel6vjldoq4ftwqd-958570842900.asia-southeast1.run.app)
+**Live app:** [https://resolvex-ai.vercel.app/]
 
 ## What it does
 - Error-code extraction (`SQL30082N`, `EADDRINUSE`, ...) and technology detection (Docker, Db2, PostgreSQL, Python, Git, React, Node.js, Kubernetes, Linux) before ranking, both used to boost matching fixes.
