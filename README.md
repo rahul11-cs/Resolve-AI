@@ -1,6 +1,6 @@
 # Resolve AI: Empirical Developer Troubleshooting Ranked by IBM Db2 Success Rates
 
-[![Live App](https://img.shields.io/badge/Live%20App-AI%20Studio%20Preview-0070f3?style=for-the-badge)](https://ais-pre-kld3r2fel6vjldoq4ftwqd-958570842900.asia-southeast1.run.app)
+[![Live App](https://img.shields.io/badge/Live%20App-AI%20Studio%20Preview-0070f3?style=for-the-badge)](https://resolvex-ai.vercel.app/)
 [![GitHub Pull Request](https://img.shields.io/badge/Pull%20Request-%231%20Submission-2ea44f?style=for-the-badge&logo=github)](https://github.com/rahul11-cs/Resolve-AI-/pull/1)
 [![Database](https://img.shields.io/badge/Database-IBM%20Db2%20on%20Cloud-0f62fe?style=for-the-badge&logo=ibm)](https://www.ibm.com/products/db2)
 [![AI Framework](https://img.shields.io/badge/AI%20Framework-LangChain%20Core-1c3c3c?style=for-the-badge&logo=chainlink)](https://www.langchain.com/)
@@ -8,8 +8,7 @@
 
 > **IBM Db2 TechX Workshop Hackathon Submission**  
 > **Track:** Developer Tools & AI Infrastructure  
-> **Live App URL:** [https://ais-pre-kld3r2fel6vjldoq4ftwqd-958570842900.asia-southeast1.run.app](https://ais-pre-kld3r2fel6vjldoq4ftwqd-958570842900.asia-southeast1.run.app)  
-> **Vercel Production Target:** [https://resolve-ai.vercel.app](https://resolve-ai.vercel.app)  
+> **Live App URL:** [https://resolvex-ai.vercel.app/]   
 > **GitHub Repository:** [https://github.com/rahul11-cs/Resolve-AI-](https://github.com/rahul11-cs/Resolve-AI-)  
 > **Mandatory Pull Request:** [https://github.com/rahul11-cs/Resolve-AI-/pull/1](https://github.com/rahul11-cs/Resolve-AI-/pull/1)
 
